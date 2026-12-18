@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://witalikwasiliw-boop.github.io/parent-care-media/sitemap.xml
