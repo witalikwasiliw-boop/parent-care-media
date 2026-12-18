@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 6-Stage Parent Care Map</title>
+<meta name="claude:search" content="A free interactive checklist for adult children caring for an aging parent. Pick the stage your family is in, tick off the to-dos and see the costliest mistake to avoid at each of six stages. Includes the five key documents and the main Medicare coverage gaps. Teal and amber caregiving guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f2a28);--ink:light-dark(#1d2b2a,#eef5f4);--teal:#184D49;--soft:light-dark(#eef5f4,#173c39);--line:light-dark(#d4e3e1,#2b5551);--amber:#F2A541;--red:#D64545;--mute:light-dark(#55706c,#a9c4c0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--teal);color:#FAF0DC;padding:40px 16px 34px}
+.w{max-width:1100px;margin:0 auto;padding:0 16px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 10px;font-weight:800}
+header p{margin:0;max-width:640px;color:#f6dcae;font-size:17px}
+.road{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:26px}
+.road button{font:600 14px Inter,sans-serif;border:0;border-radius:10px;padding:10px 6px;min-height:58px;background:#2a6a64;color:#FAF0DC;cursor:pointer}
+.road button b{display:block;font-size:20px}
+.road button[aria-pressed=true]{background:var(--amber);color:#1d2b2a}
+.road button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+main{padding:28px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.st{border:1.5px solid var(--line);border-radius:14px;padding:16px 18px}
+.st.on{border-color:var(--amber);box-shadow:0 0 0 3px color-mix(in srgb,var(--amber) 35%,transparent)}
+.st h2{margin:0 0 4px;font-size:20px;display:flex;gap:10px;align-items:center}
+.n{background:var(--teal);color:#fff;border-radius:50%;width:32px;height:32px;display:inline-grid;place-items:center;font-size:15px;flex:none}
+.st:nth-child(3) .n{background:var(--red)}
+.d{color:var(--mute);margin:0 0 10px;font-size:15px}
+label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer;font-size:15.5px}
+input[type=checkbox]{width:20px;height:20px;margin-top:2px;accent-color:var(--teal);flex:none}
+label:has(input:checked) span{text-decoration:line-through;color:var(--mute)}
+.m{background:color-mix(in srgb,var(--amber) 16%,transparent);border-left:4px solid var(--amber);padding:8px 10px;font-size:14.5px;margin-top:10px;border-radius:0 8px 8px 0}
+.prog{font-size:13px;color:var(--mute);margin-top:8px}
+section.band{background:var(--soft);padding:30px 0;margin-top:30px}
+h3{font-size:26px;line-height:1.1;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.cta{background:var(--teal);color:#FAF0DC;padding:30px 0;margin-top:0}
+.cta a{display:inline-block;background:var(--amber);color:#1d2b2a;font-weight:800;text-decoration:none;padding:13px 20px;border-radius:10px;margin:6px 10px 6px 0}
+.cta a.alt{background:transparent;color:#FAF0DC;border:2px solid #FAF0DC}
+.small{font-size:13px;color:var(--mute);margin-top:12px}
+.cta .small{color:#bfd8d5}
+@media(max-width:700px){.road{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header><div class="w"><h1>The 6-Stage Parent Care Map</h1><p>Caring for an aging parent happens in six predictable stages. Tap the stage your family is in today, then do the first unticked box this week. Just one.</p><div class="road" id="road"></div></div></header>
+<main class="w"><div class="grid" id="grid"></div></main>
+<section class="band"><div class="w two">
+<div><h3>Sign these 5 documents before a crisis</h3><table class="stack"><thead><tr><th>Document</th><th>What it does</th><th>Without it</th></tr></thead><tbody>
+<tr><td><b>Durable financial power of attorney</b></td><td>Lets someone you name pay bills and manage accounts</td><td>Family may need a court guardianship</td></tr>
+<tr><td><b>Healthcare proxy</b></td><td>Names who makes medical decisions</td><td>Hospital follows state default rules</td></tr>
+<tr><td><b>Advance directive</b></td><td>Writes down the care your parent wants or refuses</td><td>Family guesses under stress</td></tr>
+<tr><td><b>HIPAA authorization</b></td><td>Lets doctors share information with you</td><td>“We can’t discuss that with you”</td></tr>
+<tr><td><b>Will (maybe a trust)</b></td><td>Says who inherits and who is in charge</td><td>State law decides</td></tr></tbody></table></div>
+<div><h3>What Medicare does not cover</h3><table class="stack"><thead><tr><th>Gap</th><th>Typical cost</th><th>Look at</th></tr></thead><tbody>
+<tr><td>Long-term nursing home care</td><td>~$115,000 a year, shared room</td><td>LTC insurance, savings, Medicaid</td></tr>
+<tr><td>Rehab days 21 to 100</td><td>$222 a day (2027)</td><td>Many Medigap plans cover it</td></tr>
+<tr><td>Help at home</td><td>~$35/hr, ~$80,000 a year</td><td>VA benefits, Medicaid waivers</td></tr>
+<tr><td>Assisted living</td><td>~$6,200 a month</td><td>Savings, LTC insurance</td></tr>
+<tr><td>Dental, hearing aids, glasses</td><td>Thousands</td><td>Stand-alone plans, OTC hearing aids</td></tr>
+<tr><td>20% outpatient coinsurance</td><td>No yearly cap</td><td>Medigap or Advantage</td></tr></tbody></table>
+<p class="small">National medians, CareScout 2025 Cost of Care Survey; CMS 2027 figures. Rules change every year: check medicare.gov.</p></div>
+</div></section>
+<section class="cta"><div class="w"><h3>Get the next step every Tuesday and Friday</h3>
+<a href="https://www.youtube.com/@ParentCarePlaybookHQ?sub_confirmation=1">Subscribe on YouTube</a><a class="alt" href="https://youtu.be/M4yyRZ6j9cA">Watch: the 6 stages explained</a>
+<p class="small">The Parent Care Playbook. General information, not legal, financial or medical advice. Your ticks are saved only in this browser.</p></div></section>
+<script>{
+const S=[{"t": "Everything's fine", "d": "Parent is independent and healthy enough. The cheapest stage to plan.", "items": ["Durable financial power of attorney signed", "Healthcare proxy and advance directive signed", "HIPAA release so doctors can talk to you", "One-page parent file: meds, doctors, insurance, where accounts and passwords are kept", "Know their Medicare type: Original + Medigap, or Advantage", "One calm conversation: \u201cWhat would you want if\u2026?\u201d"], "m": "Waiting for a reason. After a dementia diagnosis it may be too late to sign."}, {"t": "First signs", "d": "Unpaid bills, a dent in the car, the same story twice, weight loss.", "items": ["Go to one doctor visit together", "Ask for the free Medicare Annual Wellness Visit (it includes a cognitive check)", "Home safety: grab bars, lighting, loose rugs gone, stairs", "Set up bill autopay or view-only bank access", "Talk with siblings about who does what"], "m": "Making it a fight about independence. Ask \u201cCan I help with\u2026?\u201d instead."}, {"t": "Crisis & hospital", "d": "A fall, a stroke, an infection. Where most families enter the map.", "items": ["Ask on day one: \u201cInpatient or observation?\u201d Rehab coverage depends on it", "Bring the parent file and the signed documents", "Meet the discharge planner early, not on the last day", "Know you can appeal a discharge you think is unsafe"], "m": "Accepting the first discharge plan without a single question."}, {"t": "30 days after discharge", "d": "When readmissions are most likely.", "items": ["Follow-up appointment within 1 to 2 weeks", "Compare the hospital med list with the home med list, line by line", "Confirm home health or rehab actually started", "Write down warning signs and who to call"], "m": "Hearing \u201c100 days covered\u201d and thinking it means 100 days free."}, {"t": "Ongoing care", "d": "Care becomes the new normal: home help, assisted living or a nursing home.", "items": ["Price the real options in your area", "Check what pays: savings, long-term care insurance, VA benefits, Medicaid", "See an elder law attorney before moving or gifting any money", "Plan respite for the main caregiver"], "m": "Spending down savings first and asking questions after."}, {"t": "End of life", "d": "The stage nobody wants to talk about, so it's often handled badly.", "items": ["Ask the doctor whether hospice could help now", "Make sure the doctors have the written wishes", "Ask whether your state uses a POLST form", "Know where the will and the accounts list are"], "m": "Calling hospice in the last few days instead of months earlier."}];
+const key='pcp-map-v1';let st={};try{st=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(st))}catch(e){}};
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const road=document.getElementById('road'),grid=document.getElementById('grid');
+road.innerHTML=S.map((s,i)=>`<button id="r${i}" aria-pressed="${st.cur===i}"><b>${i+1}</b>${esc(s.t)}</button>`).join('');
+grid.innerHTML=S.map((s,i)=>`<article class="st${st.cur===i?' on':''}" id="s${i}"><h2><span class="n">${i+1}</span>${esc(s.t)}</h2><p class="d">${esc(s.d)}</p>${s.items.map((t,j)=>`<label><input type="checkbox" id="c${i}_${j}" ${st['c'+i+'_'+j]?'checked':''}><span>${esc(t)}</span></label>`).join('')}<div class="m"><b>Costliest mistake:</b> ${esc(s.m)}</div><div class="prog" id="p${i}"></div></article>`).join('');
+const prog=()=>S.forEach((s,i)=>{const d=s.items.filter((_,j)=>st['c'+i+'_'+j]).length;document.getElementById('p'+i).textContent=`${d} of ${s.items.length} done`});
+prog();
+grid.addEventListener('change',e=>{if(e.target.type==='checkbox'){st[e.target.id.slice(0)]=e.target.checked;save();prog()}});
+road.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.id.slice(1);st.cur=i;save();
+road.querySelectorAll('button').forEach((x,k)=>x.setAttribute('aria-pressed',k===i));
+grid.querySelectorAll('.st').forEach((x,k)=>x.classList.toggle('on',k===i));
+document.getElementById('s'+i).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
+}</script></body></html>
