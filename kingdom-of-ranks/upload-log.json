@@ -516,6 +516,15 @@
       "url": "https://youtube.com/shorts/YSkouZ3iapQ",
       "status": "scheduled",
       "publish_kyiv": "2026-12-31 15:00"
+    },
+    {
+      "type": "short",
+      "topic": "3d",
+      "name": "pigeon",
+      "youtube_id": "_YCiZ2ERs0U",
+      "url": "https://youtube.com/shorts/_YCiZ2ERs0U",
+      "status": "scheduled",
+      "publish_kyiv": "2026-12-29 20:00"
     }
   ],
   "troy_long_pinned_comment": "pinned 2026-12-25: Which rank would you have been? ..."
