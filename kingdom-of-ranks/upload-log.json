@@ -616,5 +616,35 @@
    "status": "scheduled; pin 'Had you ever heard of the Iolaire? YES or NO' after release; respectful tone in replies",
    "thread": "3D"
   }
+ ],
+ "log": [
+  {
+   "date": "2026-12-26",
+   "action": "made_private",
+   "reason": "Sasha: no more cuts from long videos; 3 original 3D Shorts a day",
+   "ids": [
+    "et4OT3riqJE",
+    "qSobYv74BAQ",
+    "rQZl71GzCZw",
+    "y_JUrx9mfbE",
+    "jdszVIE4EkA",
+    "laH3p8fcy94",
+    "0zqYVIcQXEA",
+    "B8eeMLiXE44",
+    "c72iEMByf20",
+    "uFUXnzOXJaM",
+    "YSkouZ3iapQ",
+    "ePzHv6B0EXk",
+    "htWjY93OlXo",
+    "z6L2tAKPtkM",
+    "iWMv2ed4KIM",
+    "3IC6jBqvNhU",
+    "M5hGwm-3K8k",
+    "TFcoLmgU1KQ",
+    "yUoqoAxvsIg",
+    "sgQJhfyx0F4",
+    "AtFdd07qESE"
+   ]
+  }
  ]
 }
