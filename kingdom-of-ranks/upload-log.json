@@ -533,47 +533,62 @@
    "name": "rome_long",
    "id": "DMcLdArhUIE",
    "title": "How to Read a Roman Soldier's Rank in 3 Seconds",
-   "status": "set public after processing; upload was in progress when the Mac went offline 26.12"
+   "status": "public 26.12, pinned comment, playlist, end screen"
   },
   {
    "name": "rome_hook",
    "scheduled_kyiv": "2027-01-01 10:00",
-   "status": "scheduled (uploading when Mac went offline, verify)"
+   "status": "scheduled",
+   "id": "z6L2tAKPtkM"
   },
   {
    "name": "rome_legionary",
    "scheduled_kyiv": "2027-01-01 15:00",
-   "status": "scheduled (uploading when Mac went offline, verify)"
+   "status": "scheduled",
+   "id": "iWMv2ed4KIM"
   },
   {
    "name": "rome_optio",
    "scheduled_kyiv": "2027-01-01 20:00",
-   "status": "scheduled (uploading when Mac went offline, verify)"
+   "status": "scheduled",
+   "id": "3IC6jBqvNhU"
   },
   {
    "name": "rome_signifer",
    "scheduled_kyiv": "2027-01-02 10:00",
-   "status": "scheduled (uploading when Mac went offline, verify)"
+   "status": "scheduled",
+   "id": "M5hGwm-3K8k"
   },
   {
    "name": "rome_centurion",
    "scheduled_kyiv": "2027-01-02 15:00",
-   "status": "scheduled (uploading when Mac went offline, verify)"
+   "status": "scheduled",
+   "id": "TFcoLmgU1KQ"
   },
   {
    "name": "rome_tribune",
    "scheduled_kyiv": "2027-01-02 20:00",
-   "status": "scheduled (uploading when Mac went offline, verify)"
+   "status": "scheduled",
+   "id": "yUoqoAxvsIg"
   },
   {
    "name": "rome_legate",
    "scheduled_kyiv": "2027-01-03 10:00",
-   "status": "scheduled (uploading when Mac went offline, verify)"
+   "status": "scheduled",
+   "id": "sgQJhfyx0F4"
   },
   {
    "name": "rome_test",
    "scheduled_kyiv": "2027-01-03 15:00",
-   "status": "unknown, Mac went offline mid-upload"
+   "status": "scheduled",
+   "id": "AtFdd07qESE"
+  },
+  {
+   "name": "pirate",
+   "id": "7XTrQ7wngvs",
+   "scheduled_kyiv": "2026-12-31 20:00",
+   "status": "scheduled; pin 'Did a real pirate think of it first? YES or NO 👇' after release",
+   "thread": "3D"
   }
  ]
 }
