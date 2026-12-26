@@ -589,6 +589,25 @@
    "scheduled_kyiv": "2026-12-31 20:00",
    "status": "scheduled; pin 'Did a real pirate think of it first? YES or NO 👇' after release",
    "thread": "3D"
+  },
+  {
+   "name": "grape",
+   "id": "b4uXbBdfRXs",
+   "scheduled_kyiv": "2026-12-30 20:00",
+   "status": "scheduled; pin 'Would you try it this year? YES or NO 👇' after release",
+   "thread": "3D"
+  },
+  {
+   "name": "agamemnon_moved",
+   "id": "htWjY93OlXo",
+   "scheduled_kyiv": "2027-01-04 10:00",
+   "status": "moved from 30.12 20:00"
+  },
+  {
+   "name": "rower_moved",
+   "id": "ePzHv6B0EXk",
+   "scheduled_kyiv": "2027-01-03 20:00",
+   "status": "moved from 26.12 20:00"
   }
  ]
 }
