@@ -687,6 +687,16 @@
    "id": "z2AqU8vpWIc",
    "publish": "2026-12-28 20:00 Kyiv",
    "pin": "Genius or crazy? One word 👇"
+  },
+  {
+   "date": "2026-12-26",
+   "action": "scheduled",
+   "name": "legion_long",
+   "id": "MR5hKUVpKX0",
+   "title": "Your Life at Every Rank of the French Foreign Legion",
+   "publish": "2026-12-28 18:00 Kyiv",
+   "playlist": "Every Rank in History: Sparta, Medieval & More",
+   "todo": "end screen + pinned comment after processing"
   }
  ]
 }
