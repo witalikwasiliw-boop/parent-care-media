@@ -608,6 +608,13 @@
    "id": "ePzHv6B0EXk",
    "scheduled_kyiv": "2027-01-03 20:00",
    "status": "moved from 26.12 20:00"
+  },
+  {
+   "name": "iolaire",
+   "id": "ndwlqJt8DnU",
+   "scheduled_kyiv": "2026-12-26 20:00",
+   "status": "scheduled; pin 'Had you ever heard of the Iolaire? YES or NO' after release; respectful tone in replies",
+   "thread": "3D"
   }
  ]
 }
