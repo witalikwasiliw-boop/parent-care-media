@@ -750,12 +750,25 @@
    "date": "2026-12-27",
    "action": "scheduled",
    "name": "dumbwars_long",
-   "id": "pJCNtxYip60",
+   "id": "ejRYgck3m1w",
    "title": "Ranking the Dumbest Wars in History (One Started Over a Pig)",
    "publish": "2026-12-30 18:00 Kyiv",
    "playlist": "Every Rank in History: Sparta, Medieval & More",
    "pin": "Which war was the dumbest? Type its number 👇",
-   "todo": "end screen after processing"
+   "todo": "end screen after processing",
+   "note": "re-uploaded 27.12: first upload pJCNtxYip60 broke off (unfinished draft, left in place)"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "arctic_long",
+   "id": "qaYcvwT7cE0",
+   "title": "How 11 Soldiers Survived an Arctic Winter, Then Got Left Behind",
+   "publish": "2027-01-01 18:00 Kyiv",
+   "playlist": "Every Rank in History: Sparta, Medieval & More",
+   "pin": "Eleven people, one hut, four months of night. Which job do you take: cook, bear guard, teacher or dentist? 👇",
+   "todo": "end screen after processing",
+   "trial": "must beat 422 views in 14 days"
   }
  ]
 }
