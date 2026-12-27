@@ -745,6 +745,17 @@
    "id": "EfskhOYJRu4",
    "publish": "2026-12-31 16:00 Kyiv",
    "pin": "Rate 2026 from 1 to 10, and name one good thing 🐶"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "dumbwars_long",
+   "id": "pJCNtxYip60",
+   "title": "Ranking the Dumbest Wars in History (One Started Over a Pig)",
+   "publish": "2026-12-30 18:00 Kyiv",
+   "playlist": "Every Rank in History: Sparta, Medieval & More",
+   "pin": "Which war was the dumbest? Type its number 👇",
+   "todo": "end screen after processing"
   }
  ]
 }
