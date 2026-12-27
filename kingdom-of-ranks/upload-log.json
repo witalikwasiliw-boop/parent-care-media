@@ -697,6 +697,54 @@
    "publish": "2026-12-28 18:00 Kyiv",
    "playlist": "Every Rank in History: Sparta, Medieval & More",
    "todo": "end screen + pinned comment after processing"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "rabbits",
+   "id": "pH24QbGMDrE",
+   "publish": "2026-12-29 12:00 Kyiv",
+   "pin": "Do you believe the general, or did he make it up?"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "dino",
+   "id": "RXE9derRIVE",
+   "publish": "2026-12-29 16:00 Kyiv",
+   "pin": "Which dinosaur would you recruit first? 🦖"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "knock",
+   "id": "jhAzbSrvGM8",
+   "publish": "2026-12-30 12:00 Kyiv",
+   "pin": "Pea at the window or snooze button? ⏰"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "rome",
+   "id": "dqgLxoy_Koo",
+   "publish": "2026-12-30 16:00 Kyiv",
+   "pin": "You land in Rome with ONE item. What is it? 🍕"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "days",
+   "id": "g5BzzaEVErU",
+   "publish": "2026-12-31 12:00 Kyiv",
+   "pin": "Delete 10 days of 2026. Which ones? ✂"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "scheduled",
+   "name": "end26",
+   "id": "EfskhOYJRu4",
+   "publish": "2026-12-31 16:00 Kyiv",
+   "pin": "Rate 2026 from 1 to 10, and name one good thing 🐶"
   }
  ]
 }
