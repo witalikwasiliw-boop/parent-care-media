@@ -1,0 +1,45 @@
+{
+ "title": "What If You Were a 4-Star General Hiding as a New Recruit?",
+ "description": "This story is fictional.\n\nYou are a four-star general. You are also on your knees, cleaning a toilet with a toothbrush, because one training base has perfect scores, zero complaints and one secret letter every month. So you shave your head and get on the bus. Nobody knows who you are. Except one person, and there are four clues.\n\nHow many did you catch? Tell me your number, 0 to 4.\n\n0:00 The general and the toothbrush\n0:30 The letters\n1:18 The bus\n2:08 The empty frame\n2:41 Bottom of the ladder\n3:35 The colonel\n4:07 The box\n4:42 One more day\n5:31 Week five\n6:17 The river\n7:14 The storm breaks\n8:23 Four clues\n9:10 New orders\n10:06 The bunk\n10:40 The next bus\n\nWhat is real: the US Army really does take recruits up to age 42 (since 2026), basic training really is 10 weeks long, and a colonel really is four ranks below a four-star general. Fort Harlan and everyone in it are made up.\n\nSources: Military Times (enlistment age), goarmy.com and Fort Leonard Wood (basic training).\nAnimation and voices are AI-assisted.\n\n#whatif #army #animation",
+ "tags": [
+  "what if",
+  "what if you were a general",
+  "general undercover",
+  "undercover general",
+  "new recruit",
+  "boot camp story",
+  "drill sergeant",
+  "army animation",
+  "four star general",
+  "what if story",
+  "animated story",
+  "military story"
+ ],
+ "pinned_comment": "The mug, the name, the frame, the bunk. How many did you catch BEFORE the general did? 0 to 4, be honest ⭐",
+ "covers_test": [
+  {
+   "file": "cover-a.jpg",
+   "text": "I OUTRANK HIM",
+   "note": "same moment as frame 0 of the video; use as the main cover"
+  },
+  {
+   "file": "cover-b.jpg",
+   "text": "SAME GUY?!"
+  },
+  {
+   "file": "cover-c.jpg",
+   "text": "SOMEONE KNOWS"
+  }
+ ],
+ "end_screen": {
+  "video": "https://youtu.be/-kOdOhqj6ek",
+  "from": "11:03.5",
+  "to": "11:09",
+  "place_video_in": "the empty gold frame on the right: x 975-1585, y 290-645 of 1920x1080",
+  "subscribe_button": "left side, under the stars, only if it does not cover the two people",
+  "note": "before 11:03.5 four falling cards still cover the frame"
+ },
+ "language": "en",
+ "category": "Entertainment",
+ "made_for_kids": false
+}
