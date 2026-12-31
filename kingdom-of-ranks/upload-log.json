@@ -900,6 +900,17 @@
       "replaces": "dqgLxoy_Koo",
       "oldStatus": "private, no date (kept, not deleted)",
       "pin": "You land in Rome with ONE item. What is it? 🍕"
+    },
+    {
+      "name": "nypd_long",
+      "videoId": "W4JOQJshlVc",
+      "url": "https://youtu.be/W4JOQJshlVc",
+      "title": "Every NYPD Rank Explained: From Rookie to 5-Star Boss",
+      "scheduled": "2027-01-03T20:00+01:00",
+      "abTest": "thumbnail only: cover-a (main), cover-b, cover-c",
+      "endScreen": "-kOdOhqj6ek from 8:55:15 in gold frame",
+      "pin": "How many times did you see the pigeon? 🐦 Drop your number BEFORE you read the replies. The real answer is in the first reply below.",
+      "pinFirstReply": "Pigeon answer: 11. Hydrant, tow truck roof, police car roof, detective's window, front desk, captain's map, step six (with a tiny hat), helicopter, the commissioner's phone, behind the folder, and on the cart in the tow lot."
     }
   ]
 }
