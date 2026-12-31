@@ -1,0 +1,50 @@
+{
+ "title": "Every NYPD Rank Explained: From Rookie to 5-Star Boss",
+ "title_backup": "The NYPD's 5-Star Boss Isn't Even a Cop (Every Rank Explained)",
+ "description": "Five stars on the badge, thirty-four thousand cops taking orders, and the boss is a civilian in a suit. Climb all eleven steps of the New York City Police Department, from a rookie on day four to the commissioner, while one missing hot dog cart turns into the biggest case in the city.\n\nA pigeon follows the case from the very first step. How many times did you see it? Leave your number in the comments.\n\n0:00 The boss who isn't a cop\n0:37 Police officer\n1:34 Sergeant, the first real boss\n2:25 Detective, the side door\n3:21 Lieutenant and the white shirt\n4:01 Captain, the last test\n4:53 Deputy inspector and inspector\n5:41 Chiefs, one to four stars\n6:35 The commissioner\n7:30 The folder\n8:08 Read any uniform in 3 seconds\n\nThe numbers: headcounts by rank are New York City open data as of July 27, 2026 (collected on Wikipedia). Pay figures are base pay from NYC civil service exam notices and union contracts and leave out overtime and extras. The commissioner's pay is the 2024 figure. The fake shield story comes from a 2009 New York Times report. Theodore Roosevelt led the city's police board from 1895 to 1897.\n\nThe hot dog cart, Officer Reyes and everyone else in the story are made up. This video is not affiliated with or endorsed by the NYPD or the City of New York.\n\nSources: NYC Open Data, NYC Department of Citywide Administrative Services (exam notices), Sergeants Benevolent Association, Detectives' Endowment Association, New York Times, Theodore Roosevelt Presidential Library, National Park Service.\nAnimation and voices are AI-assisted.\n\n#nypd #police #ranks",
+ "tags": [
+  "nypd ranks",
+  "every nypd rank",
+  "police ranks explained",
+  "nypd",
+  "nypd ranks explained",
+  "police officer",
+  "sergeant vs detective",
+  "lieutenant",
+  "police captain",
+  "chief of department",
+  "police commissioner",
+  "new york police",
+  "detective rank",
+  "police insignia",
+  "kingdom of ranks"
+ ],
+ "pinned_comment": "How many times did you see the pigeon? 🐦 Drop your number BEFORE you read the replies. The real answer is in the first reply below.",
+ "pinned_comment_first_reply": "Pigeon answer: 11. Hydrant, tow truck roof, police car roof, detective's window, front desk, captain's map, step six (with a tiny hat), helicopter, the commissioner's phone, behind the folder, and on the cart in the tow lot.",
+ "covers_test": [
+  {
+   "file": "cover-a.jpg",
+   "text": "NOT A COP",
+   "note": "same moment as frame 0 of the video; use as the main cover"
+  },
+  {
+   "file": "cover-b.jpg",
+   "text": "EVERY RANK"
+  },
+  {
+   "file": "cover-c.jpg",
+   "text": "WHO'S BOSS?"
+  }
+ ],
+ "end_screen": {
+  "video": "https://youtu.be/-kOdOhqj6ek",
+  "from": "8:55.5",
+  "to": "9:03",
+  "place_video_in": "the empty gold-framed board: x 880-1505, y 360-712 of 1920x1080 (the camera moves a little, this area stays inside the frame the whole time)",
+  "subscribe_button": "left side, only if it does not cover the two people",
+  "note": "the board is empty on purpose: it is made for the end screen video"
+ },
+ "language": "en",
+ "category": "Education",
+ "made_for_kids": false
+}
