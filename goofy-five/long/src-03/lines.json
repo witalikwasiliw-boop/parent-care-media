@@ -1,0 +1,1073 @@
+[
+{
+"who": "S",
+"text": "Somebody ate my tuna sandwich.",
+"start": 0.05,
+"dur": 2.428,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "That's terrible. Was it good?",
+"start": 2.758,
+"dur": 1.322,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Twenty cats were in the building. One of them did it.",
+"start": 4.48,
+"dur": 3.296,
+"item": 0,
+"ss": "grid",
+"num": false
+},
+{
+"who": "P",
+"text": "How awful.",
+"start": 8.056,
+"dur": 0.781,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "What are you eating right now?",
+"start": 9.117,
+"dur": 1.81,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Evidence.",
+"start": 11.207,
+"dur": 0.622,
+"item": 0,
+"ss": 44.6,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect nineteen.",
+"start": 12.728,
+"dur": 1.535,
+"item": 1,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "The house cat. A silent hunter.",
+"start": 14.403,
+"dur": 2.336,
+"item": 1,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I'm not hunting. I'm checking shoes.",
+"start": 17.02,
+"dur": 2.97,
+"item": 1,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Nobody here is wearing shoes.",
+"start": 20.27,
+"dur": 2.378,
+"item": 1,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Exactly. Suspicious.",
+"start": 22.928,
+"dur": 1.698,
+"item": 1,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect eighteen.",
+"start": 25.426,
+"dur": 1.465,
+"item": 2,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "Where were you at noon?",
+"start": 27.031,
+"dur": 1.552,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Asleep.",
+"start": 28.863,
+"dur": 0.917,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "And at one o'clock?",
+"start": 30.059,
+"dur": 1.368,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Asleep.",
+"start": 31.708,
+"dur": 0.917,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "And now?",
+"start": 32.904,
+"dur": 0.802,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Please. I've had a very long day.",
+"start": 33.986,
+"dur": 2.427,
+"item": 2,
+"ss": 9.6,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect seventeen.",
+"start": 37.313,
+"dur": 1.546,
+"item": 3,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Let me in.",
+"start": 38.999,
+"dur": 0.911,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Very well. I'll open the door.",
+"start": 40.19,
+"dur": 2.261,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "No. Now I want to go out.",
+"start": 42.73,
+"dur": 1.682,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "You are out.",
+"start": 44.692,
+"dur": 1.015,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Then let me in.",
+"start": 45.987,
+"dur": 1.075,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect sixteen.",
+"start": 47.862,
+"dur": 1.418,
+"item": 4,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "Have you seen my phone?",
+"start": 49.42,
+"dur": 1.889,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "No.",
+"start": 51.589,
+"dur": 0.503,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "It's under your chin.",
+"start": 52.372,
+"dur": 1.535,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "That's my pillow. Sometimes it rings.",
+"start": 54.187,
+"dur": 1.874,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect fifteen.",
+"start": 56.861,
+"dur": 1.39,
+"item": 5,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Look! I climbed the tallest tree in the world!",
+"start": 58.391,
+"dur": 2.159,
+"item": 5,
+"ss": 4.9,
+"num": false
+},
+{
+"who": "S",
+"text": "You are two feet off the ground.",
+"start": 60.831,
+"dur": 1.892,
+"item": 5,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Two feet! Call the newspapers!",
+"start": 63.003,
+"dur": 1.856,
+"item": 5,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "How will you get down?",
+"start": 65.139,
+"dur": 1.448,
+"item": 5,
+"ss": 6.6,
+"num": false
+},
+{
+"who": "P",
+"text": "What is down?",
+"start": 66.867,
+"dur": 0.732,
+"item": 5,
+"ss": 9.0,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect fourteen.",
+"start": 68.599,
+"dur": 1.412,
+"item": 6,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "You are destroying my fence.",
+"start": 70.151,
+"dur": 1.901,
+"item": 6,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I'm hugging it.",
+"start": 72.332,
+"dur": 0.862,
+"item": 6,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "With your claws?",
+"start": 73.474,
+"dur": 1.125,
+"item": 6,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "We have a strong relationship.",
+"start": 74.879,
+"dur": 1.54,
+"item": 6,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect thirteen.",
+"start": 77.219,
+"dur": 1.413,
+"item": 7,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "The hunter studies his prey.",
+"start": 78.772,
+"dur": 1.856,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "It's a leaf.",
+"start": 80.907,
+"dur": 0.846,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "He waits for the perfect moment.",
+"start": 82.033,
+"dur": 1.974,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Still a leaf.",
+"start": 84.288,
+"dur": 0.915,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "And now, he strikes!",
+"start": 85.482,
+"dur": 1.558,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "You need a hobby, Reginald.",
+"start": 87.32,
+"dur": 1.623,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect twelve.",
+"start": 89.743,
+"dur": 1.27,
+"item": 8,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "Cats cannot resist a box. It is science. Watch.",
+"start": 91.153,
+"dur": 3.563,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "What box?",
+"start": 94.997,
+"dur": 0.84,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "That box. Right there.",
+"start": 96.336,
+"dur": 1.629,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I'm not getting in the box.",
+"start": 98.245,
+"dur": 1.412,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Why not?",
+"start": 99.937,
+"dur": 0.836,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Because you're filming.",
+"start": 101.053,
+"dur": 1.039,
+"item": 8,
+"ss": 10.6,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect eleven.",
+"start": 102.892,
+"dur": 1.421,
+"item": 9,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I saw who took your sandwich.",
+"start": 104.453,
+"dur": 1.908,
+"item": 9,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "You did? Describe him!",
+"start": 106.642,
+"dur": 1.562,
+"item": 9,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Tall. No fur. Very ugly sweater.",
+"start": 108.484,
+"dur": 2.648,
+"item": 9,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "So, a hairless cat!",
+"start": 111.412,
+"dur": 1.579,
+"item": 9,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Sure. Let's go with that.",
+"start": 113.272,
+"dur": 1.55,
+"item": 9,
+"ss": 13.4,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect ten.",
+"start": 115.721,
+"dur": 1.198,
+"item": 10,
+"ss": null,
+"num": true
+},
+{
+"who": "A",
+"text": "Did you eat the sandwich?",
+"start": 117.059,
+"dur": 1.123,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "B",
+"text": "Did you eat the sandwich?",
+"start": 118.462,
+"dur": 1.095,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "A",
+"text": "I asked first.",
+"start": 119.836,
+"dur": 0.948,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "B",
+"text": "I asked second.",
+"start": 121.064,
+"dur": 0.939,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "This went on for three hours.",
+"start": 122.283,
+"dur": 2.008,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect nine.",
+"start": 125.091,
+"dur": 1.275,
+"item": 11,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Your faucet is dripping.",
+"start": 126.506,
+"dur": 1.752,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Oh. I can fix that.",
+"start": 128.538,
+"dur": 1.556,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Don't you dare. I booked it until four.",
+"start": 130.373,
+"dur": 2.481,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect eight.",
+"start": 133.654,
+"dur": 1.244,
+"item": 12,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "Those books are very old. Please, be careful.",
+"start": 135.038,
+"dur": 3.02,
+"item": 12,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Shh. I'm reading.",
+"start": 138.338,
+"dur": 1.696,
+"item": 12,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "You are standing on Shakespeare.",
+"start": 140.314,
+"dur": 2.059,
+"item": 12,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "And he's very comfortable.",
+"start": 142.653,
+"dur": 1.568,
+"item": 12,
+"ss": 20,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect seven.",
+"start": 145.322,
+"dur": 1.204,
+"item": 13,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "Here, we see a cat.",
+"start": 146.666,
+"dur": 1.432,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "No, you don't.",
+"start": 148.378,
+"dur": 0.811,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "I can see you.",
+"start": 149.469,
+"dur": 1.161,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "You see a pillow.",
+"start": 150.909,
+"dur": 0.896,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "A pillow with ears?",
+"start": 152.085,
+"dur": 1.444,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "It's a very nice pillow.",
+"start": 153.809,
+"dur": 1.287,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect six.",
+"start": 155.896,
+"dur": 1.118,
+"item": 14,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "Is this one broken?",
+"start": 157.154,
+"dur": 1.532,
+"item": 14,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I'm charging.",
+"start": 158.966,
+"dur": 1.207,
+"item": 14,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Charging?",
+"start": 160.453,
+"dur": 0.846,
+"item": 14,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Solar power. I'm at four percent.",
+"start": 161.579,
+"dur": 2.208,
+"item": 14,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect five.",
+"start": 164.586,
+"dur": 1.213,
+"item": 15,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "You there! I have questions!",
+"start": 165.939,
+"dur": 1.756,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I was never here.",
+"start": 167.975,
+"dur": 1.405,
+"item": 15,
+"ss": 4.3,
+"num": false
+},
+{
+"who": "S",
+"text": "I can still see you.",
+"start": 170.28,
+"dur": 1.439,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "No, you can't.",
+"start": 171.999,
+"dur": 1.165,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect four.",
+"start": 174.064,
+"dur": 1.161,
+"item": 16,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I can't stop running! It's three in the morning!",
+"start": 175.365,
+"dur": 1.885,
+"item": 16,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "It is noon.",
+"start": 177.53,
+"dur": 1.047,
+"item": 16,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Somewhere, it's three in the morning!",
+"start": 178.857,
+"dur": 1.505,
+"item": 16,
+"ss": 7.3,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect three.",
+"start": 181.162,
+"dur": 1.217,
+"item": 17,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "He sits like a king.",
+"start": 182.519,
+"dur": 1.434,
+"item": 17,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I have my own statue.",
+"start": 184.233,
+"dur": 2.202,
+"item": 17,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "That statue is not of you.",
+"start": 186.715,
+"dur": 2.078,
+"item": 17,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Not yet.",
+"start": 189.074,
+"dur": 1.054,
+"item": 17,
+"ss": 7.3,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect two.",
+"start": 191.127,
+"dur": 1.164,
+"item": 18,
+"ss": null,
+"num": true
+},
+{
+"who": "S",
+"text": "Did you eat my sandwich?",
+"start": 192.431,
+"dur": 1.747,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "My client has no comment.",
+"start": 194.458,
+"dur": 1.621,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Who is your client?",
+"start": 196.359,
+"dur": 1.411,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Also me. This interview is over.",
+"start": 198.05,
+"dur": 1.758,
+"item": 18,
+"ss": 4.2,
+"num": false
+},
+{
+"who": "S",
+"text": "Suspect one.",
+"start": 200.808,
+"dur": 1.147,
+"item": 19,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I can't watch this anymore! I'll tell you everything!",
+"start": 202.095,
+"dur": 2.878,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "So it was you!",
+"start": 205.253,
+"dur": 1.177,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "No, Reginald. It was you.",
+"start": 206.71,
+"dur": 1.659,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Who, me?",
+"start": 208.649,
+"dur": 0.875,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Eleven forty this morning. You ate it. You said, yum.",
+"start": 209.804,
+"dur": 3.242,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "I did say yum.",
+"start": 213.326,
+"dur": 1.305,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "In the ugly sweater.",
+"start": 214.911,
+"dur": 1.018,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "S",
+"text": "Then all twenty cats are innocent!",
+"start": 216.429,
+"dur": 2.387,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Of the first sandwich.",
+"start": 219.096,
+"dur": 1.212,
+"item": 19,
+"ss": 9.0,
+"num": false
+},
+{
+"who": "S",
+"text": "What second sandwich?",
+"start": 220.907,
+"dur": 1.471,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "C",
+"text": "Delicious.",
+"start": 222.729,
+"dur": 0.745,
+"item": 19,
+"ss": "18242544@45",
+"num": false
+},
+{
+"who": "S",
+"text": "Who did you suspect? One to twenty. Tell me in the comments.",
+"start": 224.074,
+"dur": 3.666,
+"item": 19,
+"ss": "grid",
+"num": false
+}
+]

@@ -1,0 +1,421 @@
+{
+ "voice": "/tmp/S33/033.wav",
+ "title": [
+  [
+   [
+    "ANIMALS AT ",
+    "#FFFFFF"
+   ],
+   [
+    "THE GYM",
+    "#FFD21F"
+   ]
+  ],
+  [
+   [
+    "IN ",
+    "#FFFFFF"
+   ],
+   [
+    "JANUARY",
+    "#FF4B3E"
+   ]
+  ]
+ ],
+ "shots": [
+  {
+   "clip": "/tmp/clips/8502274.mp4",
+   "ss": 7.6,
+   "cx": 0.33,
+   "cy": 0.3,
+   "zoom": 1.0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "place": "GORILLA",
+   "who": "New year, new me, bro",
+   "emoji": "🦍",
+   "rank": 5,
+   "note": "DIET: 1 CARROT",
+   "vo": [
+    0,
+    1.55475
+   ],
+   "dur": 1.6666666666666667,
+   "words": [
+    [
+     "BRO.",
+     0
+    ],
+    [
+     "I",
+     0.44
+    ],
+    [
+     "ATE",
+     0.52
+    ],
+    [
+     "ONE",
+     0.84
+    ],
+    [
+     "CARROT.",
+     1.08
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/8502226.mp4",
+   "ss": 4,
+   "cx": 0.22,
+   "cy": 0.5,
+   "zoom": 1.0,
+   "punch": 0.35,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "place": "GORILLA",
+   "who": "New year, new me, bro",
+   "emoji": "🦍",
+   "rank": 5,
+   "note": "DIET: 1 CARROT",
+   "vo": [
+    1.6547500000000002,
+    2.62075
+   ],
+   "dur": 1.2666666666666666,
+   "words": [
+    [
+     "LOOK",
+     0
+    ],
+    [
+     "AT",
+     0.28
+    ],
+    [
+     "MY",
+     0.44
+    ],
+    [
+     "BACK!",
+     0.6
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/15361076.mp4",
+   "ss": 3.6,
+   "cx": 0.6,
+   "cy": 0.2,
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "place": "GIBBON",
+   "who": "Been up here since Monday",
+   "emoji": "🐒",
+   "rank": 4,
+   "note": "CARDIO: TOO MUCH",
+   "vo": [
+    2.7207500000000002,
+    4.037208333333334
+   ],
+   "dur": 1.7,
+   "words": [
+    [
+     "HELP!",
+     0
+    ],
+    [
+     "I",
+     0.2
+    ],
+    [
+     "DON'T",
+     0.36
+    ],
+    [
+     "KNOW",
+     0.52
+    ],
+    [
+     "HOW",
+     0.68
+    ],
+    [
+     "TO",
+     0.84
+    ],
+    [
+     "STOP!",
+     0.92
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/17301128.mp4",
+   "ss": 12.2,
+   "cx": 0.5,
+   "cy": 0.9,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "place": "BEAR",
+   "who": "Trainer wanted",
+   "emoji": "🐻",
+   "rank": 3,
+   "note": "TRAINERS LEFT: 0",
+   "vo": [
+    4.137208333333334,
+    5.486625
+   ],
+   "dur": 1.6333333333333333,
+   "words": [
+    [
+     "MY",
+     0
+    ],
+    [
+     "TRAINER",
+     0.12
+    ],
+    [
+     "SAID,",
+     0.52
+    ],
+    [
+     "LOSE",
+     0.76
+    ],
+    [
+     "WEIGHT.",
+     1.0
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/17368212.mp4",
+   "ss": 13.2,
+   "cx": 0.5,
+   "cy": 0.6,
+   "punch": 0.5,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "place": "BEAR",
+   "who": "Trainer wanted",
+   "emoji": "🐻",
+   "rank": 3,
+   "note": "TRAINERS LEFT: 0",
+   "vo": [
+    5.586625000000001,
+    6.805041666666668
+   ],
+   "dur": 1.6666666666666667,
+   "words": [
+    [
+     "SO",
+     0
+    ],
+    [
+     "I",
+     0.12
+    ],
+    [
+     "LOST",
+     0.28
+    ],
+    [
+     "THE",
+     0.52
+    ],
+    [
+     "TRAINER.",
+     0.68
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/7515873.mp4",
+   "ss": 5,
+   "cx": 0.5,
+   "cy": 0.85,
+   "zoom": 1.35,
+   "punch": 1.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "place": "LABRADOR",
+   "who": "Looks fast. Is not.",
+   "emoji": "🐶",
+   "rank": 2,
+   "note": "WORKOUT: SHOPPING",
+   "vo": [
+    6.905041666666667,
+    9.312625
+   ],
+   "dur": 2.7666666666666666,
+   "words": [
+    [
+     "I",
+     0
+    ],
+    [
+     "BOUGHT",
+     0.04
+    ],
+    [
+     "THE",
+     0.36
+    ],
+    [
+     "OUTFIT.",
+     0.52
+    ],
+    [
+     "THAT'S",
+     1.16
+    ],
+    [
+     "ENOUGH",
+     1.4
+    ],
+    [
+     "FOR",
+     1.72
+    ],
+    [
+     "TODAY.",
+     1.96
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/2474636.mp4",
+   "ss": 1.6,
+   "cx": 0.75,
+   "cy": 0.5,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "place": "SEA LION",
+   "who": "Gym member since January 1",
+   "emoji": "🦭",
+   "rank": 1,
+   "note": "LEG DAY",
+   "vo": [
+    9.412625,
+    11.07
+   ],
+   "dur": 2.2666666666666666,
+   "words": [
+    [
+     "TODAY",
+     0
+    ],
+    [
+     "IS",
+     0.52
+    ],
+    [
+     "LEG",
+     0.76
+    ],
+    [
+     "DAY.",
+     1.32
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/2474636.mp4",
+   "ss": 4.2,
+   "cx": 0.8,
+   "cy": 0.6,
+   "zoom": 1.15,
+   "punch": 0.5,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "place": "SEA LION",
+   "who": "Gym member since January 1",
+   "emoji": "🦭",
+   "rank": 1,
+   "note": "LEG DAY",
+   "vo": [
+    11.17,
+    12.437833333333334
+   ],
+   "dur": 1.7666666666666666,
+   "words": [
+    [
+     "I",
+     0
+    ],
+    [
+     "DON'T",
+     0.2
+    ],
+    [
+     "HAVE",
+     0.44
+    ],
+    [
+     "LEGS.",
+     0.68
+    ]
+   ]
+  },
+  {
+   "clip": "/tmp/clips/8502274.mp4",
+   "ss": 12.4,
+   "cx": 0.36,
+   "cy": 0.3,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "ask": [
+    "WHICH ONE",
+    "ARE YOU?"
+   ],
+   "vo": [
+    12.537833333333333,
+    13.828416666666667
+   ],
+   "dur": 1.7333333333333334,
+   "words": [
+    [
+     "WHICH",
+     0
+    ],
+    [
+     "ONE",
+     0.2
+    ],
+    [
+     "ARE",
+     0.44
+    ],
+    [
+     "YOU,",
+     0.6
+    ],
+    [
+     "BRO?",
+     0.84
+    ]
+   ]
+  }
+ ]
+}
