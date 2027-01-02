@@ -1,0 +1,33 @@
+# Підписи для TikTok і Facebook (гілка про просування бере звідси)
+- 001-...-novoice: НЕ публікувати, 001 уже вийшов з голосом
+- 003-fails-started-well: Ranking fails that started SO well 😂 Wait for number 1 👇 #funny #fails #ranking
+- 004-santas-december-24: тільки 24 грудня, краще до обіду. Ranking Santas on December 24 🎅😂 Which one are you? #christmas #santa #funny #ranking
+- 005-animals-monday-morning: тільки в понеділок 28 грудня зранку. Ranking animals on Monday morning 😴 I'm number 1 every week. #animals #monday #funny #ranking
+- 006-animals-christmas-day: тільки 25 грудня. Ranking animals on Christmas Day 🎄 Number 1 got socks again 🧦😂 #christmas #animals #funny #ranking
+- 007-people-vs-snow: з 26 грудня. Ranking people vs snow ❄️😂 Tree 1, human 0. #winter #fails #funny #ranking
+- 008-cats-zero-manners: з 27 грудня. Ranking cats with ZERO manners 😼 Which one is yours? #cats #funnycats #funny #ranking
+- 009-times-gravity-won: з 29 грудня. Ranking times gravity won 😂 Number 1 never had a chance 🌊 #fails #funnyfails #funny #ranking
+- 010-athletes-bad-day: з 30 грудня. Ranking athletes on a bad day 🥅😂 Which one hurt the most? #sports #fails #funny #ranking
+- 011-how-2026-went: тільки 31 грудня. Ranking how 2026 went 😂 Which month was you? #newyear #2026 #funny #ranking
+- 014-landings-out-of-10: з 1 січня (YouTube 25.12). Ranking landings out of 10 😂 Do you agree with my scores? 🍟 #fails #funnyfails #funny #ranking
+- 012-how-my-breakfast-went: з 2 січня (YouTube 26.12). Ranking how my breakfast went 😂 It started so well 🍞 #morning #fails #funny #ranking
+- 013-pets-at-their-job: з 3 січня (YouTube 29.12 22:00). Ranking pets at their job 😂 Who gets the raise? 🔧 #pets #funnyanimals #funny #ranking
+- 015-pool-jumps-out-of-10: з 4 січня або на вільний слот раніше (YouTube 25.12). Ranking pool jumps out of 10 😂 Number 1 is STILL screaming 😱 #pool #fails #funny #ranking
+- 016-pets-zero-chill: з 5 січня або на вільний слот раніше (YouTube 4.01 22:00). Ranking pets with ZERO chill 😂 Number 1: BONK! ⚾ #dogs #funnydogs #funnyanimals #funny #ranking
+- 017-people-think-its-gta6: гаряча тема, на найближчий вільний слот від 26 грудня (YouTube 26.12 11:00). Ranking people who think it's GTA 6 😂 Number 1: MISSION FAILED 🎮 #gta6 #gaming #fails #funny #ranking
+- 018-my-2027-goals: 31 грудня або 1–3 січня (YouTube 2.01 00:45). Ranking my 2027 goals so far 😂 0 out of 5. Which one did you fail first? #newyear #2027 #goals #funny #ranking
+- 019-coworkers-first-day-back: тільки 4 січня, понеділок (YouTube 5.01 01:15). Ranking coworkers on the first day back 😂 Is it Friday yet? 🎉 #work #coworkers #office #funny #ranking
+- 020-sibling-fights: з 2 січня (YouTube 3.01 01:00). Ranking fights between siblings 😂 Who started it? 😼 #cats #dogs #siblings #funnyanimals #ranking
+- 021-water-entries-out-of-10: з 27 грудня (YouTube 26.12 15:00). Ranking water entries out of 10 😂 Number 1 emptied the pool 💦 #pool #jump #fails #funny #ranking
+- 022-tiny-dog-drama: з 31 грудня (YouTube 31.12 22:00). Ranking drama by one tiny dog 😂 Does he get the Oscar? Clips: JennaMarbles on YouTube, "I Filmed My Dog Whenever He Cried…" (youtube.com/watch?v=xf0Mi3kWKhY), CC BY 4.0, edited. #dogs #funnydogs #ranking
+- 023-dog-swimmers-out-of-10: з 1 січня (YouTube 1.01 22:00). Ranking dog swimmers out of 10 😂 Your scores? 0-10. Clips: JennaMarbles on YouTube, "Teaching My Dogs How To Swim" (youtube.com/watch?v=olONgK_CxG4), CC BY 4.0, edited. #dogs #swimming #funnydogs #ranking
+- 024-dog-train-passengers: з 2 січня (YouTube 2.01 22:00). Ranking passengers on the dog train 🚂😂 Who should drive? 1-5. Clips: JennaMarbles on YouTube, "I Made A Train For My Dogs" (youtube.com/watch?v=CZAgIPqD_D0), CC BY 4.0, edited. #dogs #funnydogs #ranking
+- 025-things-two-dogs-bought: з 3 січня (YouTube 3.01 22:00). Ranking things two dogs bought 💳😂 Best item? 1-5. Clips: JennaMarbles on YouTube, "Buying My Dogs Everything They Touch" (youtube.com/watch?v=qfxoHNtXpZk), CC BY 4.0, edited. #dogs #shopping #funnydogs #ranking
+- 026-traps-for-one-detective: з 5 січня (YouTube 5.01 22:00). Ranking traps for one detective 🕵️😂 Best trap? 1-5. Clips: Stokes Twins on YouTube, "I Built a SECRET Room You'd Never Find!" (youtube.com/watch?v=r_mnfK15Uyc), CC BY 4.0, edited. #funny #fails #detective #ranking
+- 027-places-a-detective-checked: з 7 січня (YouTube 7.01 22:00). Ranking places a detective checked 🕵️😂 Would you hire him? Clips: Stokes Twins on YouTube, "I Built a SECRET Room You'd Never Find!" (youtube.com/watch?v=r_mnfK15Uyc), CC BY 4.0, edited. #funny #fails #detective #ranking
+- 028-hiding-spots-out-of-10: з 9 січня (YouTube 9.01 22:00). Ranking hiding spots out of 10 👀😂 Where would you hide? Clips: Stokes Twins on YouTube, "I Built a SECRET Room You'd Never Find!" (youtube.com/watch?v=r_mnfK15Uyc), CC BY 4.0, edited. #funny #hideandseek #ranking
+- 029-hugs-out-of-10: з 11 січня (YouTube 11.01 22:00). Ranking hugs out of 10 🫂😂 Which hug wins? 1-5. Clips: Fidias (@FidiasPanayiotou) on YouTube, "I Hugged The World's Top 100 Celebrities" (youtube.com/watch?v=92ZB43XbNmM), CC BY 4.0, edited. #funny #hugs #ranking
+- 030-food-thieves: з 29 грудня (YouTube 30.12 00:00). Ranking the funniest food thieves 🍌😂 Who is the best thief? 1-6. #animals #funnyanimals #monkey #funny #ranking
+- 031-one-star-reviews-from-pets: з 29 грудня (YouTube 28.12 22:00). Ranking 1-star reviews from pets ⭐😂 How many stars would YOUR pet give you? #dogs #cats #funnyanimals #pets #ranking (лише озвучка, музику не додавати)
+- 032-wild-jumps: з 30 грудня (YouTube 29.12 22:00). Ranking wild jumps 💦😂 Will Gus ever give a 10? What would YOU give it? #pool #jump #funnyanimals #funny #ranking (лише озвучка, музику не додавати)
+- 033-animals-at-the-gym: з 8 січня (YouTube 8.01 22:00). Ranking animals at the gym in January 🦍😂 Which one are you? 1-5. #animals #funnyanimals #gym #newyear #ranking (лише озвучка, музику не додавати)
