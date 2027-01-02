@@ -1,0 +1,1065 @@
+[
+{
+"who": "P",
+"text": "Doctor! I've gone blind!",
+"start": 0.05,
+"dur": 2.121,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Since when?",
+"start": 2.451,
+"dur": 0.932,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Since they put this hat on me.",
+"start": 3.663,
+"dur": 1.552,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Sir. Take off the hat.",
+"start": 5.495,
+"dur": 1.495,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "It's a miracle!",
+"start": 7.27,
+"dur": 1.818,
+"item": 0,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Twenty patients. One doctor. That's me, Doctor Waffles.",
+"start": 9.938,
+"dur": 3.815,
+"item": 1,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "He has no medical training.",
+"start": 14.033,
+"dur": 1.514,
+"item": 1,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Next!",
+"start": 15.827,
+"dur": 0.668,
+"item": 1,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number nineteen.",
+"start": 17.344,
+"dur": 1.008,
+"item": 2,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I have a sore throat.",
+"start": 18.472,
+"dur": 1.393,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Where does it hurt?",
+"start": 20.145,
+"dur": 1.215,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "It starts here. And it ends on the second floor.",
+"start": 21.64,
+"dur": 2.589,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Open wide.",
+"start": 24.509,
+"dur": 1.091,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Like this?",
+"start": 25.88,
+"dur": 0.793,
+"item": 2,
+"ss": 5.0,
+"num": false
+},
+{
+"who": "D",
+"text": "I'll be honest. I can't reach that.",
+"start": 27.573,
+"dur": 2.239,
+"item": 2,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number eighteen.",
+"start": 30.662,
+"dur": 0.909,
+"item": 3,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "My owner bought me a two hundred dollar bed.",
+"start": 31.691,
+"dur": 2.239,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "And?",
+"start": 34.211,
+"dur": 0.567,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I sleep in the box it came in.",
+"start": 35.058,
+"dur": 1.713,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "So what is the problem?",
+"start": 37.051,
+"dur": 1.598,
+"item": 3,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Oh, there's no problem. I just wanted someone to know.",
+"start": 38.929,
+"dur": 2.818,
+"item": 3,
+"ss": 26,
+"num": false
+},
+{
+"who": "N",
+"text": "Number seventeen.",
+"start": 42.597,
+"dur": 1.059,
+"item": 4,
+"ss": null,
+"num": true
+},
+{
+"who": "D",
+"text": "Whose bag is that?",
+"start": 43.775,
+"dur": 1.246,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "What bag?",
+"start": 45.301,
+"dur": 0.607,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "The one you're eating from.",
+"start": 46.189,
+"dur": 1.842,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Oh. That bag. A tourist gave it to me.",
+"start": 48.311,
+"dur": 1.697,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Did he give it to you?",
+"start": 50.288,
+"dur": 1.408,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "He ran away. That's basically the same thing.",
+"start": 51.976,
+"dur": 2.117,
+"item": 4,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number sixteen.",
+"start": 54.943,
+"dur": 0.987,
+"item": 5,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I wanted one baby, doctor. Maybe two.",
+"start": 56.05,
+"dur": 3.904,
+"item": 5,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "And how many do you have?",
+"start": 60.235,
+"dur": 1.587,
+"item": 5,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Nine, ten... Kevin, stop moving! ...One, two...",
+"start": 62.102,
+"dur": 5.698,
+"item": 5,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Ma'am, when did you last sleep?",
+"start": 68.08,
+"dur": 1.713,
+"item": 5,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "May.",
+"start": 70.074,
+"dur": 1.363,
+"item": 5,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number fifteen.",
+"start": 72.287,
+"dur": 0.954,
+"item": 6,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Hi! I'm Kevin!",
+"start": 73.361,
+"dur": 2.266,
+"item": 6,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Kevin. Your mother is looking for you.",
+"start": 75.907,
+"dur": 2.168,
+"item": 6,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I know! Best day of my life!",
+"start": 78.355,
+"dur": 2.617,
+"item": 6,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number fourteen.",
+"start": 81.822,
+"dur": 0.965,
+"item": 7,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Doctor, I started a diet.",
+"start": 82.907,
+"dur": 1.389,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Good. When do you eat?",
+"start": 84.576,
+"dur": 1.295,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I don't understand the question.",
+"start": 86.15,
+"dur": 1.44,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Then, when do you stop?",
+"start": 87.87,
+"dur": 1.375,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Now I understand even less.",
+"start": 89.525,
+"dur": 1.517,
+"item": 7,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number thirteen.",
+"start": 91.893,
+"dur": 1.049,
+"item": 8,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "You told me to start running!",
+"start": 93.061,
+"dur": 3.206,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Excellent. How far did you get?",
+"start": 96.547,
+"dur": 1.968,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I don't know! You never told me how to stop!",
+"start": 98.795,
+"dur": 2.507,
+"item": 8,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number twelve.",
+"start": 102.152,
+"dur": 0.916,
+"item": 9,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Do not touch me. ... Why did you stop?",
+"start": 103.188,
+"dur": 2.111,
+"item": 9,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "You told him to stop.",
+"start": 105.58,
+"dur": 1.496,
+"item": 9,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "And you believed me?",
+"start": 107.355,
+"dur": 1.24,
+"item": 9,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number eleven.",
+"start": 109.445,
+"dur": 0.873,
+"item": 10,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "This is Steve. He's the only one who listens.",
+"start": 110.438,
+"dur": 2.608,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Steve is a tree.",
+"start": 113.326,
+"dur": 1.431,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Steve, don't listen to him.",
+"start": 115.037,
+"dur": 1.715,
+"item": 10,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number ten.",
+"start": 117.602,
+"dur": 0.79,
+"item": 11,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Brenda bought a new lamp.",
+"start": 118.512,
+"dur": 1.465,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "How long have you been watching the neighbors?",
+"start": 120.257,
+"dur": 2.37,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Six years. Somebody has to.",
+"start": 122.907,
+"dur": 2.444,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "That's spying.",
+"start": 125.631,
+"dur": 1.066,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "It's called caring, doctor.",
+"start": 126.977,
+"dur": 1.52,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "What color is the lamp?",
+"start": 128.777,
+"dur": 1.669,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Beige.",
+"start": 130.725,
+"dur": 0.587,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Oh, Brenda.",
+"start": 131.593,
+"dur": 1.131,
+"item": 11,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Nurse, how many are left?",
+"start": 133.574,
+"dur": 1.572,
+"item": 12,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Nine. And number one is the worst case I've ever seen.",
+"start": 135.426,
+"dur": 2.945,
+"item": 12,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Send them in.",
+"start": 138.651,
+"dur": 0.967,
+"item": 12,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number nine.",
+"start": 140.468,
+"dur": 0.784,
+"item": 13,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I asked for a little off the top.",
+"start": 141.372,
+"dur": 1.78,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "And what happened?",
+"start": 143.432,
+"dur": 1.207,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "They gave me a ponytail. I'm a grown man, doctor. I have a mortgage.",
+"start": 144.919,
+"dur": 3.66,
+"item": 13,
+"ss": 14.8,
+"num": false
+},
+{
+"who": "D",
+"text": "You live under a couch.",
+"start": 148.859,
+"dur": 1.569,
+"item": 13,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "And it's expensive.",
+"start": 150.708,
+"dur": 1.271,
+"item": 13,
+"ss": 7.2,
+"num": false
+},
+{
+"who": "N",
+"text": "Number eight.",
+"start": 152.829,
+"dur": 0.799,
+"item": 14,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I wrote a song. It's called, three AM.",
+"start": 153.749,
+"dur": 3.007,
+"item": 14,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Did your family like it?",
+"start": 157.036,
+"dur": 1.705,
+"item": 14,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "They threw a slipper! Musicians get flowers. Legends get slippers.",
+"start": 159.021,
+"dur": 3.946,
+"item": 14,
+"ss": 0.3,
+"num": false
+},
+{
+"who": "N",
+"text": "Number seven.",
+"start": 163.868,
+"dur": 0.861,
+"item": 15,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Doctor. I'm in a bucket.",
+"start": 164.849,
+"dur": 1.544,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "I can see that.",
+"start": 166.673,
+"dur": 1.121,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Nobody asked me why.",
+"start": 168.074,
+"dur": 1.369,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Why are you in the bucket?",
+"start": 169.723,
+"dur": 1.787,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "I don't wanna talk about it.",
+"start": 171.79,
+"dur": 1.47,
+"item": 15,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number six.",
+"start": 174.11,
+"dur": 0.833,
+"item": 16,
+"ss": null,
+"num": true
+},
+{
+"who": "D",
+"text": "How many treats did you have today?",
+"start": 175.063,
+"dur": 2.26,
+"item": 16,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Zero. I am starving.",
+"start": 177.603,
+"dur": 1.389,
+"item": 16,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "It says here, eleven.",
+"start": 179.272,
+"dur": 1.764,
+"item": 16,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Who told you?",
+"start": 181.316,
+"dur": 0.956,
+"item": 16,
+"ss": 6.9,
+"num": false
+},
+{
+"who": "N",
+"text": "Number five.",
+"start": 183.172,
+"dur": 0.879,
+"item": 17,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "I did. I saw everything. I have pictures.",
+"start": 184.172,
+"dur": 4.234,
+"item": 17,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "You are sitting in a bowl of food.",
+"start": 188.686,
+"dur": 2.325,
+"item": 17,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "They pay me well.",
+"start": 191.29,
+"dur": 1.116,
+"item": 17,
+"ss": 28,
+"num": false
+},
+{
+"who": "N",
+"text": "Number four.",
+"start": 193.256,
+"dur": 0.788,
+"item": 18,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Doctor, I did nothing all day, and I'm exhausted.",
+"start": 194.164,
+"dur": 3.353,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Take a nap.",
+"start": 197.797,
+"dur": 1.015,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Before my nap, or after my nap?",
+"start": 199.092,
+"dur": 2.316,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Instead of it.",
+"start": 201.687,
+"dur": 1.066,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Let's not get crazy.",
+"start": 203.033,
+"dur": 1.432,
+"item": 18,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number three.",
+"start": 205.315,
+"dur": 0.788,
+"item": 19,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "It's him! It's him! My best friend! I haven't seen him in four minutes!",
+"start": 206.223,
+"dur": 4.81,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "I can't treat this. This is just love.",
+"start": 211.314,
+"dur": 2.584,
+"item": 19,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Number two.",
+"start": 214.748,
+"dur": 0.789,
+"item": 20,
+"ss": null,
+"num": true
+},
+{
+"who": "P",
+"text": "Doctor, I think someone is following me.",
+"start": 215.657,
+"dur": 2.453,
+"item": 20,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Since when?",
+"start": 218.39,
+"dur": 0.932,
+"item": 20,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Tuesday. I'm afraid to look.",
+"start": 219.602,
+"dur": 1.921,
+"item": 20,
+"ss": null,
+"num": false
+},
+{
+"who": "B",
+"text": "Hi, Gary.",
+"start": 221.803,
+"dur": 0.9,
+"item": 20,
+"ss": null,
+"num": false
+},
+{
+"who": "P",
+"text": "Doctor. It knows my name.",
+"start": 222.983,
+"dur": 1.963,
+"item": 20,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "That was everyone. So, who is number one?",
+"start": 225.797,
+"dur": 2.717,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "You are, doctor.",
+"start": 228.793,
+"dur": 0.895,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Me? I am perfectly healthy. I am a calm, serious professional.",
+"start": 229.969,
+"dur": 4.349,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Ball.",
+"start": 234.598,
+"dur": 0.529,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "D",
+"text": "Ball? Where? Where's the ball?!",
+"start": 235.408,
+"dur": 1.897,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "He's not a doctor. He's a dog in a coat.",
+"start": 238.205,
+"dur": 2.433,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "K",
+"text": "Then who are you?",
+"start": 240.918,
+"dur": 1.32,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Also a dog.",
+"start": 242.518,
+"dur": 0.93,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "F",
+"text": "Doctor! I put the hat back on. I saw the bill.",
+"start": 243.728,
+"dur": 3.701,
+"item": 21,
+"ss": null,
+"num": false
+},
+{
+"who": "N",
+"text": "Which patient are you? Tell us in the comments. One to twenty. Next!",
+"start": 247.709,
+"dur": 4.003,
+"item": 21,
+"ss": null,
+"num": false,
+"end": true
+}
+]
