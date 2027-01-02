@@ -1,0 +1,50 @@
+{
+ "title": "What If You Were a Pawn Who REFUSED to Become a Queen?",
+ "title_backup": "The Pawn Who Said No to the Crown (A Real Chess Game)",
+ "description": "You are a pawn. One point. The cheapest soldier on the board. You cross the whole war, you reach rank eight, they offer you the crown... and if you take it, all your friends fell for nothing.\n\nThe clock stops at 5:20. You get five seconds to find the only move that wins. What did you say: Queen, Rook, Bishop or Knight? Tell me in the comments before you watch the answer.\n\n0:00 The crown\n0:32 Rank two: one point\n1:26 Rank five: two steps\n2:01 Move ten: the Rook\n2:28 Twenty-seven moves of waiting\n3:00 The Bishop's gift\n3:40 Two slow people\n4:18 Four checks\n5:02 Five seconds\n5:49 Rank eight\n6:35 Glasgow, 1895\n7:15 Inside the box\n\nThe whole game. Every move is legal, go ahead and check:\n1.c4 Nf6 2.d4 d5 3.c5 b5 4.g3 h5 5.Nf3 h4 6.Nbd2 Bh3 7.e3 Bxf1 8.Kxf1 hxg3 9.hxg3 Rxh1+ 10.Kg2 Rxd1 11.Nb3 Rd3 12.Na5 Nbd7 13.Nb7 g6 14.Nxd8 Rxd8 15.e4 dxe4 16.Ne5 Rxd4 17.Nxd7 Ra4 18.f3 Rxa2 19.fxe4 Nxe4 20.Nxf8 Nxg3 21.Kxg3 Rxb2 22.Nxg6 fxg6 23.Rxa7 g5 24.Bxg5 Rb8 25.Bxe7 Rb7 26.Rxb7 Kd7 27.Rxb5 Kc6 28.Bf8 Kxb5 29.Bd6 cxd6 30.c6 Ka4 31.Kf4 Ka3 32.Kf5 Ka2 33.Ke6 Ka1 34.Kxd6 Rd2+ 35.Kc5 Rd6 36.Kb6 Rd5 37.c7 Rd6+ 38.Kb5 Rd5+ 39.Kb4 Rd4+ 40.Kb3 Rd3+ 41.Kc2 Rd4 42.c8=R Ra4 43.Kb3\n\nThe ending is real. In May 1895 the chess column of the Glasgow Weekly Citizen, edited by former Scottish champion Georges Barbier, said this position was a draw. One week later he had to correct it: Fernando Saavedra, a Spanish priest from the Glasgow Chess Club, had found the one winning move. Players still call it the Saavedra position. The moves before it, and everything the pieces say, were made up for this story.\n\n\"The king and the pawn go back in the same box\" is an old proverb. The earliest version found so far is from England, 1629.\n\nSources: Chess Scotland (Fernando Saavedra biography), Quote Investigator (king and pawn proverb).\nAnimation and voices are AI-assisted.\n\n#chess #pawn #story",
+ "tags": [
+  "chess",
+  "chess story",
+  "pawn promotion",
+  "what if you were a pawn",
+  "pawn to queen",
+  "underpromotion",
+  "saavedra position",
+  "chess animation",
+  "chess pieces",
+  "stalemate",
+  "chess puzzle",
+  "rook vs pawn",
+  "animated story",
+  "chess ranks",
+  "kingdom of ranks"
+ ],
+ "pinned_comment": "Be honest: when the clock was ticking, what did you say? ♛ Queen ♜ Rook ♝ Bishop ♞ Knight. Answer first, then read the replies. ♟️",
+ "pinned_comment_first_reply": "And a second challenge: the full game is in the description. All 43 moves are legal. Find one that isn't and I'll pin your comment.",
+ "covers_test": [
+  {
+   "file": "cover-a.jpg",
+   "text": "IT'S A TRAP",
+   "note": "same moment as the first frame of the video; use as the main cover"
+  },
+  {
+   "file": "cover-b.jpg",
+   "text": "PICK ONE"
+  },
+  {
+   "file": "cover-c.jpg",
+   "text": "NOT A QUEEN"
+  }
+ ],
+ "end_screen": {
+  "video": "https://youtu.be/K0QxUJyWT5U",
+  "from": "8:00.5",
+  "to": "8:08",
+  "place_video_in": "the empty gold-framed board on the left: x 96-904, y 284-738 of 1920x1080 (the camera moves a little, this area stays inside the frame the whole time)",
+  "subscribe_button": "right side only if it does not cover the pawn with the red scarf",
+  "note": "the board is empty on purpose: it is made for the end screen video"
+ },
+ "language": "en",
+ "category": "Education",
+ "made_for_kids": false
+}
